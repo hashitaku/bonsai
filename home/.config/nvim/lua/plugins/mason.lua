@@ -26,8 +26,6 @@ return {
         opts = {
             automatic_enable = false,
             ensure_installed = {
-                "angularls",
-                "copilot",
                 "cssls",
                 "html",
                 "powershell_es",
